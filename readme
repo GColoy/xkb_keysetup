@@ -1,0 +1,4 @@
+
+# xkb_setup.sh
+
+A script to set up a custom key remapping, mapping the ö, ä and ü keys on a german keyboard to "(", "{" and "[".
